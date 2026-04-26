@@ -194,6 +194,114 @@
     }
 }
 
+/* ========== ACADEMIC LEADERSHIP - RESPONSIVE ========== */
+/* Kwa screen kubwa */
+.leader-card-clean {
+    background: #ffffff;
+    padding: 20px 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.leader-img-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #f8f9fa;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* RESPONSIVE KWENYE SCREEN NDOGO */
+@media (max-width: 992px) {
+    .leader-img-container {
+        width: 130px;
+        height: 130px;
+    }
+    
+    .leader-card-clean {
+        padding: 15px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .leader-card-clean {
+        padding: 12px 8px;
+        margin-bottom: 15px;
+    }
+    
+    .leader-img-container {
+        width: 110px;
+        height: 110px;
+        margin-bottom: 10px !important;
+    }
+    
+    .leader-details h6 {
+        font-size: 0.85rem !important;
+    }
+    
+    .leader-details p {
+        font-size: 0.55rem !important;
+    }
+    
+    /* Reduce padding na margins */
+    .container-xxl.py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+    
+    .mb-5 {
+        margin-bottom: 1.5rem !important;
+    }
+    
+    .g-4 {
+        --bs-gutter-y: 0.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .leader-card-clean {
+        padding: 10px 5px;
+        margin-bottom: 10px;
+    }
+    
+    .leader-img-container {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .leader-details h6 {
+        font-size: 0.75rem !important;
+    }
+    
+    .leader-details p {
+        font-size: 0.5rem !important;
+        letter-spacing: 0.3px;
+    }
+    
+    .btn-social {
+        width: 25px;
+        height: 25px;
+        font-size: 0.6rem;
+    }
+}
+
+/* Kwa screen kubwa sana */
+@media (min-width: 1400px) {
+    .leader-card-clean {
+        padding: 25px 20px;
+    }
+    
+    .leader-img-container {
+        width: 170px;
+        height: 170px;
+    }
+}
+/* ========== END ACADEMIC LEADERSHIP ========== */
+
 /* Kwa screen zenye urefu mdogo sana (landscape mobile) */
 @media (max-height: 500px) and (orientation: landscape) {
     .header-carousel .owl-carousel-item {
@@ -1128,64 +1236,66 @@
     </style>
 
     <div class="container-xxl py-5 bg-white">
-        <div class="container">
-            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
-                <h6 class="section-title text-uppercase mb-2 text-primary" style="letter-spacing: 2px; font-size: 0.8rem;">Academic Leadership</h6>
-                <h2 class="mb-5 fw-bold text-dark">Our Faculty & Staff</h2>
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title text-uppercase mb-2 text-primary" style="letter-spacing: 2px; font-size: 0.75rem;">Academic Leadership</h6>
+            <h2 class="mb-4 mb-md-5 fw-bold text-dark" style="font-size: clamp(1.3rem, 5vw, 2rem);">Our Faculty & Staff</h2>
+        </div>
+        
+        <div class="row g-3 g-md-4 justify-content-center">
+            <!-- Card 1 -->
+            <div class="col-6 col-md-4 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="leader-card-clean text-center">
+                    <div class="leader-img-container mb-2 mb-md-3">
+                        <img class="img-fluid w-100 h-100" src="img/elizabeth.webp" alt="Elizabeth Nkonyoka" style="object-fit: cover;">
+                        <div class="social-overlay">
+                            <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="leader-details">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: clamp(0.75rem, 3vw, 0.95rem);">Elizabeth Nkonyoka</h6>
+                        <p class="text-primary text-uppercase mb-0" style="font-size: clamp(0.5rem, 2vw, 0.65rem); font-weight: 600; letter-spacing: 0.5px;">Manager Director</p>
+                    </div>
+                </div>
             </div>
-            
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="leader-card-clean text-center">
-                        <div class="leader-img-container mb-3">
-                            <img class="img-fluid" src="img/elizabeth.webp" alt="Elizabeth Nkonyoka">
-                            <div class="social-overlay">
-                                <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
-                        </div>
-                        <div class="leader-details">
-                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 0.95rem;">Elizabeth Nkonyoka</h6>
-                            <p class="text-primary text-uppercase mb-0" style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.5px;">Manager Director</p>
+
+            <!-- Card 2 -->
+            <div class="col-6 col-md-4 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="leader-card-clean text-center">
+                    <div class="leader-img-container mb-2 mb-md-3">
+                        <img class="img-fluid w-100 h-100" src="img/max.webp" alt="Maximillian Colbe" style="object-fit: cover;">
+                        <div class="social-overlay">
+                            <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
                         </div>
                     </div>
-                </div>
-
-                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="leader-card-clean text-center">
-                        <div class="leader-img-container mb-3">
-                            <img class="img-fluid" src="img/max.webp" alt="Maximillian Colbe">
-                            <div class="social-overlay">
-                                <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
-                        </div>
-                        <div class="leader-details">
-                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 0.95rem;">Maximillian Colbe</h6>
-                            <p class="text-primary text-uppercase mb-0" style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.5px;">Director</p>
-                        </div>
+                    <div class="leader-details">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: clamp(0.75rem, 3vw, 0.95rem);">Maximillian Colbe</h6>
+                        <p class="text-primary text-uppercase mb-0" style="font-size: clamp(0.5rem, 2vw, 0.65rem); font-weight: 600; letter-spacing: 0.5px;">Director</p>
                     </div>
                 </div>
+            </div>
 
-                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="leader-card-clean text-center">
-                        <div class="leader-img-container mb-3">
-                            <img class="img-fluid" src="img/huja.jpeg" alt="Dr. Peter O. Omondi">
-                            <div class="social-overlay">
-                                <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
+            <!-- Card 3 -->
+            <div class="col-6 col-md-4 col-lg-3 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="leader-card-clean text-center">
+                    <div class="leader-img-container mb-2 mb-md-3">
+                        <img class="img-fluid w-100 h-100" src="img/huja.jpeg" alt="Dr. Mandago Huja" style="object-fit: cover;">
+                        <div class="social-overlay">
+                            <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
                         </div>
-                        <div class="leader-details">
-                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 0.95rem;">Dr. Mandago Huja</h6>
-                            <p class="text-primary text-uppercase mb-0" style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.5px;">HOD - Clinical Medicine Department</p>
-                        </div>
+                    </div>
+                    <div class="leader-details">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: clamp(0.75rem, 3vw, 0.95rem);">Dr. Mandago Huja</h6>
+                        <p class="text-primary text-uppercase mb-0" style="font-size: clamp(0.5rem, 2vw, 0.65rem); font-weight: 600; letter-spacing: 0.5px;">HOD - Clinical Medicine</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-
+</div>
     <style>
         .leader-card-clean {
             background: #ffffff;
