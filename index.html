@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>St. Maximillian Colbe College - Official Website</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="keywords" content="college, university, education, Tanzania, St. Maximillian Colbe">
+    <meta name="description" content="St. Maximillian Colbe College - Quality Higher Education in Tanzania">
+
+    <!-- Favicon -->
+    <link href="img/logo.webp" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<style>
+     @keyframes bounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-5px);
+        }
+    }
+    
+    /* Hover effect for dropdown items */
+    .dropdown-item:hover {
+        background-color: #0d3b66;
+        color: white;
+        transition: all 0.3s ease;
+    }
+    
+    /* Active link style */
+    .navbar-nav .nav-link.active {
+        color: #ffcc00 !important;
+        font-weight: bold;
+    }
+
+     /* Make all carousel images uniform */
+    .header-carousel .owl-carousel-item {
+        height: 90vh;
+        min-height: 500px;
+        max-height: 700px;
+    }
+    
+    .header-carousel .owl-carousel-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+    
+    /* Responsive adjustment */
+    @media (max-width: 768px) {
+        .header-carousel .owl-carousel-item {
+            height: 70vh;
+            min-height: 400px;
+        }
+        .carousel-title {
+            font-size: 1.8rem !important;
+        }
+    }
+    
+    /* Smooth overlay */
+    .carousel-overlay {
+        background: linear-gradient(90deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 100%);
+    }
+    
+    /* Typography improvements */
+    .carousel-title {
+        font-size: 2.8rem;
+        font-weight: 800;
+        line-height: 1.2;
+    }
+    
+    .carousel-subtitle {
+        font-size: 1rem;
+        letter-spacing: 3px;
+    }
+    
+    .carousel-text {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .service-item:hover {
+        transform: translateY(-8px);
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+    }
+    
+    .service-item {
+        transition: all 0.3s ease;
+    }
+    
+    .bg-light a:hover {
+        color: #ffc107 !important;
+        padding-left: 5px;
+        transition: all 0.2s ease;
+    }
+    
+    .bg-light a {
+        transition: all 0.2s ease;
+        display: inline-block;
+    }
+</style>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+ 
+
+ <!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-dark shadow sticky-top p-0 w-100" style="background-color: #0d3b66; min-height: 100px;">
+    <div class="container-fluid px-0">
+
+        <!-- Logo -->
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-3 px-lg-4 py-2" style="min-width: fit-content;">
+            <img src="img/logo.webp" alt="SMCC Logo" style="height: 50px; width: auto;" class="me-2">
+            <h4 class="m-0 text-white" style="white-space: nowrap; font-size: 1.5rem;">STMC</h4>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button type="button" class="navbar-toggler me-3" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar -->
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-3 p-lg-0 py-2">
+
+                <!-- Home -->
+                <a href="index.html" class="nav-item nav-link active px-3" style="font-size: 1rem;">Home</a>
+
+                <!-- About -->
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-white px-3" style="font-size: 1rem;" data-bs-toggle="dropdown">About</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="overview.html" class="dropdown-item">Overview</a>
+                        <a href="history.html" class="dropdown-item">College History</a>
+                        <a href="vision.html" class="dropdown-item">Mission & Vision</a>
+                        <a href="leadership.html" class="dropdown-item">Leadership</a>
+                        <a href="accreditation.html" class="dropdown-item">Accreditation</a>
+                    </div>
+                </div>
+
+                <!-- Admission -->
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-white px-3" style="font-size: 1rem;" data-bs-toggle="dropdown">Admission</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="apply.html" class="dropdown-item">Online Application</a>
+                        <a href="requirements.html" class="dropdown-item">Entry Requirements</a>
+                        <a href="fees.html" class="dropdown-item">Course Fees</a>
+                        <a href="intakes.html" class="dropdown-item">Available Intakes</a>
+                    </div>
+                </div>
+
+                <!-- Academics -->
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-white px-3" style="font-size: 1rem;" data-bs-toggle="dropdown">Academics</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="certificate.html" class="dropdown-item">Certificate Programmes</a>
+                        <a href="diploma.html" class="dropdown-item">Diploma Programmes</a>
+                        <a href="degree.html" class="dropdown-item">Bachelor Degrees</a>
+                        <a href="postgraduate.html" class="dropdown-item">Postgraduate</a>
+                        <a href="online-learning.html" class="dropdown-item">Online Learning</a>
+                    </div>
+                </div>
+
+                <!-- Student Services -->
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-white px-3" style="font-size: 1rem;" data-bs-toggle="dropdown">Student Services</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="library.html" class="dropdown-item">Library</a>
+                        <a href="hostel.html" class="dropdown-item">Hostel & Accommodation</a>
+                        <a href="portal.html" class="dropdown-item">Student Portal</a>
+                        <a href="lms.html" class="dropdown-item">E-Learning</a>
+                        <a href="results.html" class="dropdown-item">Exam Results</a>
+                    </div>
+                </div>
+
+                <!-- Media & News -->
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-white px-3" style="font-size: 1rem;" data-bs-toggle="dropdown">Media</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="news.html" class="dropdown-item">Latest News</a>
+                        <a href="events.html" class="dropdown-item">College Events</a>
+                        <a href="gallery.html" class="dropdown-item">Photo Gallery</a>
+                        <a href="announcements.html" class="dropdown-item">Announcements</a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-white px-3" style="font-size: 1rem;" data-bs-toggle="dropdown">Contact</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="contact.html" class="dropdown-item">Contact Us</a>
+                        <a href="support.html" class="dropdown-item">Student Support</a>
+                        <a href="map.html" class="dropdown-item">Campus Map</a>
+                        <a href="careers.html" class="dropdown-item">Careers at SMCC</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA Button -->
+            <a href="http://127.0.0.1:8000/applicant/login" class="btn btn-light text-primary py-3 px-4 d-none d-lg-block fw-bold mx-2" style="border-radius: 0; background-color: #ffffff; font-size: 1rem; animation: bounce 1s infinite;">
+         Apply Now <i class="fa fa-arrow-right ms-2"></i>
+    </a>
+        </div>
+    </div>
+</nav>
+<!-- Navbar End -->
+
+<!-- Carousel Start -->
+
+<div class="container-fluid p-0 mb-5">
+    <div class="owl-carousel header-carousel position-relative">
+        
+        <!-- Slide 1 - Pharmaceutical Science -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max8.jpg" alt="Pharmaceutical Science at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-capsules me-2"></i>NACTE Accredited | Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Ordinary Diploma in <span class="text-warning">Pharmaceutical Science</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 200 Students
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Entry: Four passes including "D" in Chemistry & Biology
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 2 - Clinical Medicine -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max14.jpg" alt="Clinical Medicine at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-stethoscope me-2"></i>NACTE Accredited | Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Ordinary Diploma in <span class="text-warning">Clinical Medicine</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 200 Students
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Entry: Four passes including "D" in Physics, Chemistry & Biology
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 3 - Environmental Health Science -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max18.jpg" alt="Environmental Health at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-leaf me-2"></i>NACTE Accredited | Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Ordinary Diploma in <span class="text-warning">Environmental Health Science</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 150 Students
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 4 - Business Administration -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max8.jpg" alt="Business Administration at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-chart-line me-2"></i>NACTE Accredited | Non-Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Ordinary Diploma in <span class="text-warning">Business Administration</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 200 Students
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Entry: CSEE with 4 passes OR Basic Technician Certificate
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 5 - Social Work -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max14.jpg" alt="Social Work at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-hand-holding-heart me-2"></i>NACTE Accredited | Non-Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Ordinary Diploma in <span class="text-warning">Social Work</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 200 Students
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Entry: CSEE with 4 passes OR Basic Technician Certificate
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 6 - Community Development -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max18.jpg" alt="Community Development at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-city me-2"></i>NACTE Accredited | Non-Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Ordinary Diploma in <span class="text-warning">Community Development</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 200 Students
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Entry: Basic Technician Certificate OR ACSEE with Principal pass
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 7 - Early Childhood Education -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max8.jpg" alt="Early Childhood Education at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-child me-2"></i>NACTE Accredited | Non-Health Program
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Diploma in <span class="text-warning">Early Childhood Education</span>
+                            </h1>
+                            <h6 class="text-warning mb-3">Ualimu wa malezi ya watoto wadogo</h6>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3 Years | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 150 Students
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Entry: Four passes in secondary education subjects
+                            </p>
+                            
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Apply Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>More Programs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 8 - Short Courses -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="img/max14.jpg" alt="Short Courses at SMCC">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center carousel-overlay">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-warning text-uppercase mb-3 animated slideInDown carousel-subtitle">
+                                <i class="fas fa-certificate me-2"></i>Professional Development | Short Courses
+                            </h5>
+                            <h1 class="text-white animated slideInDown mb-3 carousel-title">
+                                Certificate <span class="text-warning">Short Courses</span>
+                            </h1>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-laptop-code me-2 text-warning"></i> Computer Application |
+                                <i class="fas fa-file-alt me-2 text-warning"></i> Secretarial Studies
+                            </p>
+                            <p class="text-white mb-3 carousel-text">
+                                <i class="fas fa-spa me-2 text-warning"></i> Cosmetology (Urembo) |
+                                <i class="fas fa-cut me-2 text-warning"></i> Tailoring (Ushonaji)
+                            </p>
+                            <p class="text-white mb-4 carousel-text">
+                                <i class="fas fa-clock me-2 text-warning"></i> Duration: 3, 6 & 12 Months | 
+                                <i class="fas fa-users me-2 text-warning"></i> Capacity: 150 Students
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#apply" class="btn btn-warning py-3 px-5 me-3 animated slideInLeft fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-pencil-alt me-2"></i>Enroll Now
+                                </a>
+                                <a href="#courses" class="btn btn-outline-light py-3 px-5 animated slideInRight fw-bold" style="border-radius: 30px;">
+                                    <i class="fas fa-info-circle me-2"></i>All Short Courses
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+<!-- Carousel End -->
+
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-4">
+            
+            <div class="col-lg-7 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="news-header-box mb-4" style="background-color: #17a2b8; padding: 10px 20px; border-radius: 4px 4px 0 0;">
+                    <h4 class="mb-0 text-white text-center" style="font-weight: 600;">Recent News and Downloads</h4>
+                </div>
+                
+                <div class="news-list ps-2">
+                    <div class="news-item d-flex align-items-start gap-2 mb-3">
+                        <img src="img/an.png" alt="New" class="animated-new-icon" style="width: 35px; height: auto; margin-top: 5px;">
+                        <div class="news-content">
+                            <h6 class="mb-0" style="color: #333; font-weight: 700; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Convocation and graduation ceremony on 12th and 13th dec- 2026</h6>
+                            <div class="meta-info">
+                                <small class="text-muted"><i>Posted in:</i> <span style="color: #20c997;">Recent News</span></small>
+                                <small class="text-muted ms-3"><i>on:</i> <span style="color: #20c997;">Aug 15th, 2026</span></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item d-flex align-items-start gap-2 mb-3">
+                        <img src="img/an.png" alt="New" class="animated-new-icon" style="width: 35px; height: auto; margin-top: 5px;">
+                        <div class="news-content">
+                            <h6 class="mb-0" style="color: #333; font-weight: 700;">Admission and joining instructions for various programmes 2026/2027</h6>
+                            <div class="meta-info">
+                                <small class="text-muted"><i>Posted in:</i> <span style="color: #20c997;">Recent News</span></small>
+                                <small class="text-muted ms-3"><i>on:</i> <span style="color: #20c997;">Aug 15th, 2026</span></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item d-flex align-items-start gap-2 mb-3">
+                        <img src="img/an.png" alt="New" class="animated-new-icon" style="width: 35px; height: auto; margin-top: 5px;">
+                        <div class="news-content">
+                            <h6 class="mb-0" style="color: #333; font-weight: 700;">Entry requirements Ordinary Diploma</h6>
+                            <div class="meta-info">
+                                <small class="text-muted"><i>Posted in:</i> <span style="color: #20c997;">Recent News</span></small>
+                                <small class="text-muted ms-3"><i>on:</i> <span style="color: #20c997;">Aug 8th, 2026</span></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item d-flex align-items-start gap-2 mb-3">
+                        <img src="img/an.png" alt="New" class="animated-new-icon" style="width: 35px; height: auto; margin-top: 5px;">
+                        <div class="news-content">
+                            <h6 class="mb-0" style="color: #333; font-weight: 700;">Application form for programmes</h6>
+                            <div class="meta-info">
+                                <small class="text-muted"><i>Posted in:</i> <span style="color: #20c997;">Recent News</span></small>
+                                <small class="text-muted ms-3"><i>on:</i> <span style="color: #20c997; ">August 7th, 2026</span></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item d-flex align-items-start gap-2 mb-3">
+                        <img src="img/an.png" alt="New" class="animated-new-icon" style="width: 35px; height: auto; margin-top: 5px;">
+                        <div class="news-content">
+                            <h6 class="mb-0" style="color: #333; font-weight: 700;">Almanac for 2025/2026 academic year</h6>
+                            <div class="meta-info">
+                                <small class="text-muted"><i>Posted in:</i> <span style="color: #20c997;">Recent News</span></small>
+                                <small class="text-muted ms-3"><i>on:</i> <span style="color: #20c997;">October 25th, 2025</span></small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.3s">
+                <h3 class="text-center mb-4" style="font-family: 'Georgia', serif; color: #333;">Upcoming Events</h3>
+                <hr style="width: 50px; margin: 0 auto 30px; border-top: 2px solid #333;">
+                
+                <div class="events-list">
+                    <div class="event-card d-flex border-bottom pb-3 mb-3">
+                        <div class="date-box text-center" style="border: 1px solid #ddd; min-width: 65px; height: 65px; padding: 5px;">
+                            <div class="h4 mb-0 fw-bold">15</div>
+                            <div class="small">July</div>
+                        </div>
+                        <div class="event-info ps-3">
+                            <h6 class="mb-1 fw-bold" style="color: #333;">Major Admission Window is Opening</h6>
+                            <div class="d-flex gap-3 text-muted">
+                                <small><i class="fas fa-map-marker-alt me-1"></i> Tanzania</small>
+                                <small><i class="far fa-clock me-1"></i> 00:01 A.M</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-card d-flex border-bottom pb-3 mb-3">
+                        <div class="date-box text-center" style="border: 1px solid #ddd; min-width: 65px; height: 65px; padding: 5px;">
+                            <div class="h4 mb-0 fw-bold">24</div>
+                            <div class="small">August</div>
+                        </div>
+                        <div class="event-info ps-3">
+                            <h6 class="mb-1 fw-bold" style="color: #333;">Second Admission Window Opens</h6>
+                            <div class="d-flex gap-3 text-muted">
+                                <small><i class="fas fa-map-marker-alt me-1"></i> Tanzania</small>
+                                <small><i class="far fa-clock me-1"></i> 00:01 A.M</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+<style>
+    @keyframes tku-flash {
+        0% { opacity: 1; }
+        50% { opacity: 0; }
+        100% { opacity: 1; }
+    }
+
+    .animated-new-icon {
+        /* Muda wa 0.4s unafanya iwake na kuzima kwa kasi kubwa */
+        animation: tku-flash 0.4s step-end infinite;
+        width: 35px;
+        height: auto;
+        margin-top: 5px;
+        display: inline-block;
+    }
+</style>
+
+  <div class="container-xxl py-5" style="background: #ffffff;">
+    <div class="container">
+        <div class="row g-5 align-items-stretch">
+            
+            <div class="col-lg-6 wow zoomIn" data-wow-delay="0.1s">
+                <div class="position-relative h-100 ps-4 pt-4">
+                    <img class="img-fluid w-100 h-100 shadow-lg" src="img/max4.jpg" alt="College Campus" style="object-fit: cover; border-radius: 30px; border: 8px solid #fff;">
+                    
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="border: 2px solid #ffc107; border-radius: 30px; z-index: -1; margin-top: -20px; margin-left: -20px;"></div>
+
+                    <div class="position-absolute bottom-0 start-0 m-0 mb-n3 ms-n3 p-3 rounded-4 shadow" style="background: #0d3b66; border-bottom: 5px solid #ffc107; min-width: 250px;">
+                        <div class="row g-0 text-center text-white">
+                            <div class="col-4 border-end border-secondary">
+                                <h4 class="text-warning mb-0 fw-bold">10+</h4>
+                                <small style="font-size: 0.7rem; text-transform: uppercase;">Programs</small>
+                            </div>
+                            <div class="col-4 border-end border-secondary">
+                                <h4 class="text-warning mb-0 fw-bold">1k+</h4>
+                                <small style="font-size: 0.7rem; text-transform: uppercase;">Students</small>
+                            </div>
+                            <div class="col-4">
+                                <h4 class="text-warning mb-0 fw-bold">30+</h4>
+                                <small style="font-size: 0.7rem; text-transform: uppercase;">Staff</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 wow fadeInRight d-flex flex-column justify-content-between h-100" data-wow-delay="0.3s" style="padding-top: 20px; padding-bottom: 20px;">
+                
+                <div>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div style="width: 40px; height: 2px; background: #ffc107;"></div>
+                        <span style="color: #ffc107; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.85rem;">About Our College</span>
+                    </div>
+                    
+                    <h2 class="display-6 mb-3" style="color: #0d3b66; font-weight: 800; line-height: 1.2;">
+                        Welcome to <span style="border-bottom: 3px solid #ffc107;">St. Maximilliancolbe College</span>
+                    </h2>
+                    
+                    <p class="lead mb-0 text-muted" style="font-size: 1.05rem; line-height: 1.8;">
+                        STMC is an NACTE accredited institution dedicated to academic excellence in <strong>Health Sciences</strong> and <strong>Social Sciences</strong>. We provide quality education to prepare students for a competitive global market.
+                    </p>
+                </div>
+                
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="feature-box d-flex align-items-center gap-3 p-3 border rounded-3 bg-white">
+                            <i class="fas fa-check-circle text-warning fs-5"></i>
+                            <span class="fw-bold" style="color: #0d3b66; font-size: 0.95rem;">NACTE Accredited</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="feature-box d-flex align-items-center gap-3 p-3 border rounded-3 bg-white">
+                            <i class="fas fa-microscope text-warning fs-5"></i>
+                            <span class="fw-bold" style="color: #0d3b66; font-size: 0.95rem;">Modern Research Labs</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="feature-box d-flex align-items-center gap-3 p-3 border rounded-3 bg-white">
+                            <i class="fas fa-bed text-warning fs-5"></i>
+                            <span class="fw-bold" style="color: #0d3b66; font-size: 0.95rem;">Hostel Accommodation</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="feature-box d-flex align-items-center gap-3 p-3 border rounded-3 bg-white">
+                            <i class="fas fa-user-tie text-warning fs-5"></i>
+                            <span class="fw-bold" style="color: #0d3b66; font-size: 0.95rem;">Expert Faculty</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#" class="btn btn-primary-custom px-4 py-2-5">
+                        Discover More <i class="fas fa-chevron-right ms-2 fs-7"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline-custom px-4 py-2-5">
+                        <i class="fas fa-play me-2 fs-7"></i> Virtual Tour
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Feature Box Hover Effect */
+    .feature-box {
+        transition: all 0.3s ease;
+        border-color: #eee !important;
+    }
+    
+    .feature-box:hover {
+        border-color: #ffc107 !important;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    /* Custom Buttons */
+    .btn-primary-custom {
+        background: #0d3b66;
+        color: white;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: none;
+    }
+
+    .btn-primary-custom:hover {
+        background: #ffc107;
+        color: #0d3b66;
+        transform: translateY(-2px);
+    }
+
+    .btn-outline-custom {
+        border: 2px solid #0d3b66;
+        color: #0d3b66;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        background: transparent;
+    }
+
+    .btn-outline-custom:hover {
+        background: #0d3b66;
+        color: white;
+    }
+    
+    /* Utility classes */
+    .py-2-5 { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+    .fs-7 { font-size: 0.85rem; }
+    .mb-n3 { margin-bottom: -1rem !important; }
+    .ms-n3 { margin-left: -1.5rem !important; }
+</style>
+
+<div class="container-xxl py-5 category">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <div class="d-inline-block px-3 py-1 rounded-pill mb-3" style="background: rgba(255, 193, 7, 0.15);">
+                <span style="color: #ffc107; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+                    <i class="fas fa-graduation-cap me-1"></i> NACTE Accredited
+                </span>
+            </div>
+            <h1 class="display-5 mb-3" style="color: #0d3b66; font-weight: 800;">Our <span style="color: #ffc107;">Academic Programmes</span></h1>
+            <p class="mb-5 text-muted mx-auto" style="max-width: 600px;">Join a community of learners and experts. Choose a program that fits your career path in Health or Business sciences.</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-7">
+                <div class="row g-4">
+                    <div class="col-12 wow zoomIn" data-wow-delay="0.2s">
+                        <div class="program-card position-relative overflow-hidden rounded-4 shadow-sm" style="height: 320px;">
+                            <img class="img-fluid w-100 h-100" src="img/max14.jpg" alt="Health Programs">
+                            <div class="card-overlay d-flex flex-column justify-content-end p-4">
+                                <span class="badge bg-warning text-dark align-self-start mb-2 px-3 py-2">Most Popular</span>
+                                <h3 class="text-white fw-bold mb-2">Health Sciences Department</h3>
+                                <p class="text-white-50 mb-3 small">Clinical Medicine, Pharmaceutical & Environmental Health Sciences</p>
+                                <div class="d-flex gap-4 text-white small">
+                                    <span><i class="fas fa-calendar-alt text-warning me-2"></i>3 Years</span>
+                                    <span><i class="fas fa-award text-warning me-2"></i>Diploma & Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 wow zoomIn" data-wow-delay="0.3s">
+                        <div class="program-card position-relative overflow-hidden rounded-4 shadow-sm" style="height: 240px;">
+                            <img class="img-fluid w-100 h-100" src="img/max8.jpg" alt="Business">
+                            <div class="card-overlay d-flex flex-column justify-content-end p-3">
+                                <h5 class="text-white fw-bold mb-1">Business Administration</h5>
+                                <p class="text-white-50 small mb-0">Diploma Program • 200 Seats</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 wow zoomIn" data-wow-delay="0.4s">
+                        <div class="program-card position-relative overflow-hidden rounded-4 shadow-sm" style="height: 240px;">
+                            <img class="img-fluid w-100 h-100" src="img/max18.jpg" alt="Social Work">
+                            <div class="card-overlay d-flex flex-column justify-content-end p-3">
+                                <h5 class="text-white fw-bold mb-1">Social Work</h5>
+                                <p class="text-white-50 small mb-0">Diploma Program • 200 Seats</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-5">
+                <div class="row g-4 h-100">
+                    <div class="col-12 wow zoomIn" data-wow-delay="0.5s">
+                        <div class="program-card position-relative overflow-hidden rounded-4 shadow-sm" style="height: 185px;">
+                            <img class="img-fluid w-100 h-100" src="img/max4.jpg" alt="Community">
+                            <div class="card-overlay d-flex flex-column justify-content-end p-3">
+                                <h5 class="text-white fw-bold mb-1">Community Development</h5>
+                                <p class="text-white-50 small mb-0">Ordinary Diploma • 3 Years</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 wow zoomIn" data-wow-delay="0.6s">
+                        <div class="program-card position-relative overflow-hidden rounded-4 shadow-sm" style="height: 185px;">
+                            <img class="img-fluid w-100 h-100" src="img/max14.jpg" alt="Early Childhood">
+                            <div class="card-overlay d-flex flex-column justify-content-end p-3">
+                                <h5 class="text-white fw-bold mb-1">Early Childhood Education</h5>
+                                <p class="text-white-50 small mb-0">Professional Childcare Training</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 wow zoomIn" data-wow-delay="0.7s">
+                        <div class="program-card position-relative overflow-hidden rounded-4 shadow-sm" style="height: 185px;">
+                            <img class="img-fluid w-100 h-100" src="img/max18.jpg" alt="Short Courses">
+                            <div class="card-overlay-special d-flex flex-column justify-content-end p-3">
+                                <h5 class="text-dark fw-bold mb-1">Short Vocational Courses</h5>
+                                <p class="text-dark opacity-75 small mb-0">IT, Secretarial, Tailoring & more</p>
+                                <span class="text-primary fw-bold small mt-1">Enroll Now <i class="fas fa-arrow-right ms-1"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+    </div>
+</div>
+
+<style>
+    /* 1. Zoom Effect on Hover */
+    .program-card img {
+        transition: transform 0.6s ease;
+        object-fit: cover;
+    }
+    .program-card:hover img {
+        transform: scale(1.1);
+    }
+
+    /* 2. Standard Gradient Overlay */
+    .card-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        hight: 100%;
+        background: linear-gradient(to top, rgba(13, 59, 102, 0.95) 10%, rgba(13, 59, 102, 0.2) 100%);
+        transition: background 0.3s ease;
+    }
+    
+    /* 3. Special Overlay kwa kozi fupi */
+    .card-overlay-special {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to top, rgba(255, 193, 7, 0.95) 10%, rgba(255, 193, 7, 0.3) 100%);
+    }
+
+    /* 4. Button Customization */
+    .btn-main-action {
+        background: #0d3b66;
+        color: white;
+        border-radius: 50px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        transition: all 0.3s ease;
+        border: none;
+        box-shadow: 0 4px 15px rgba(13, 59, 102, 0.2);
+    }
+    .btn-main-action:hover {
+        background: #ffc107;
+        color: #0d3b66;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(255, 193, 7, 0.3);
+    }
+
+    /* 5. Utility Overlay Height Fix */
+    .card-overlay, .card-overlay-special {
+        height: 100% !important;
+    }
+</style>
+
+
+<div class="container my-5 px-md-5">
+    <div class="rounded-3 overflow-hidden shadow-lg" 
+         style="background: #1a1a1a url('https://www.transparenttextures.com/patterns/dark-leather.png'); border: 6px solid #222;">
+        
+        <div class="p-3 p-md-4">
+            <div class="row g-2 mb-4 justify-content-center text-center">
+                <div class="col-lg-3 col-6">
+                    <div class="py-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;">
+                        <i class="fas fa-university text-white-50 mb-1" style="font-size: 0.9rem;"></i>
+                        <h6 class="text-white fw-bold mb-0" style="font-size: 1rem;">2</h6>
+                        <small class="text-white-50 d-block" style="font-size: 0.6rem; text-transform: uppercase;">Campuses</small>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div class="py-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;">
+                        <i class="fas fa-users text-white-50 mb-1" style="font-size: 0.9rem;"></i>
+                        <h6 class="text-white fw-bold mb-0" style="font-size: 1rem;">1K+</h6>
+                        <small class="text-white-50 d-block" style="font-size: 0.6rem; text-transform: uppercase;">Students</small>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div class="py-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;">
+                        <i class="fas fa-user-tie text-white-50 mb-1" style="font-size: 0.9rem;"></i>
+                        <h6 class="text-white fw-bold mb-0" style="font-size: 1rem;">35+</h6>
+                        <small class="text-white-50 d-block" style="font-size: 0.6rem; text-transform: uppercase;">Staff</small>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div class="py-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;">
+                        <i class="fas fa-book text-white-50 mb-1" style="font-size: 0.9rem;"></i>
+                        <h6 class="text-white fw-bold mb-0" style="font-size: 1rem;">58+</h6>
+                        <small class="text-white-50 d-block" style="font-size: 0.6rem; text-transform: uppercase;">Courses</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="video-item position-relative overflow-hidden shadow" style="border-radius: 8px;">
+                        <div class="ratio ratio-16x9">
+                            <img src="https://i3.ytimg.com/vi/-H-Jn6Euyno/0.jpg" class="w-100 h-100 object-fit-cover" alt="Video 1">
+                            
+                            <a href="https://www.youtube.com/watch?v=-H-Jn6Euyno" target="_blank" class="yt-play-center">
+                                <svg viewBox="0 0 68 48" width="68" height="48"><path class="ytp-large-play-button-bg" d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,0.13,34,0,34,0S12.21,0.13,6.9,1.55 c-2.93,0.78-4.63,3.26-5.42,6.19C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74" fill="#f00"></path><path d="M 45,24 27,14 27,34" fill="#fff"></path></svg>
+                            </a>
+
+                            
+                        </div>
+                        <div class="p-2 d-flex justify-content-between align-items-center" style="background: rgba(0,0,0,0.85); border-top: 1px solid #333;">
+                            <span style="font-size: 0.75rem; color: #bbb;">Watch on <b class="text-white">YouTube</b></span>
+                            <i class="fas fa-share-alt text-white-50" style="font-size: 0.75rem;"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="video-item position-relative overflow-hidden shadow" style="border-radius: 8px;">
+                        <div class="ratio ratio-16x9">
+                            <img src="https://i3.ytimg.com/vi/aLsnbF1R1WY/sddefault.jpg" class="w-100 h-100 object-fit-cover" alt="Video 2">
+                            
+                            <a href="https://www.youtube.com/watch?v=aLsnbF1R1WY" target="_blank" class="yt-play-center">
+                                <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,0.13,34,0,34,0S12.21,0.13,6.9,1.55 c-2.93,0.78-4.63,3.26-5.42,6.19C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74" fill="#f00"></path><path d="M 45,24 27,14 27,34" fill="#fff"></path></svg>
+                            </a>
+
+                            
+                        </div>
+                        <div class="p-2 d-flex justify-content-between align-items-center" style="background: rgba(0,0,0,0.85); border-top: 1px solid #333;">
+                            <span style="font-size: 0.75rem; color: #bbb;">Watch on <b class="text-white">YouTube</b></span>
+                            <i class="fas fa-share-alt text-white-50" style="font-size: 0.75rem;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-primary btn-sm px-4 rounded-pill" style="font-size: 0.7rem;">View More Videos</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Play Button Centering */
+    .yt-play-center {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 5;
+        transition: transform 0.2s ease;
+        opacity: 0.9;
+    }
+    .video-item:hover .yt-play-center {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 1;
+    }
+
+    /* Info positioning */
+    .vid-top-info {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(to bottom, rgba(0,0,0,0.6), transparent);
+    }
+
+    /* Utility */
+    .object-fit-cover { object-fit: cover; }
+    .shadow-lg { box-shadow: 0 1rem 3rem rgba(0,0,0,.35)!important; }
+</style>
+
+    <div class="container-xxl py-5 bg-white">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title text-uppercase mb-2 text-primary" style="letter-spacing: 2px; font-size: 0.8rem;">Academic Leadership</h6>
+            <h2 class="mb-5 fw-bold text-dark">Our Faculty & Staff</h2>
+        </div>
+        
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="leader-card-clean text-center">
+                    <div class="leader-img-container mb-3">
+                        <img class="img-fluid" src="img/elizabeth.webp" alt="Elizabeth Nkonyoka">
+                        <div class="social-overlay">
+                            <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="leader-details">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 0.95rem;">Elizabeth Nkonyoka</h6>
+                        <p class="text-primary text-uppercase mb-0" style="font-size: 0.65rem; fw-600; letter-spacing: 0.5px;">Manager Director</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="leader-card-clean text-center">
+                    <div class="leader-img-container mb-3">
+                        <img class="img-fluid" src="img/max.webp" alt="Maximillian Colbe">
+                        <div class="social-overlay">
+                            <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="leader-details">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 0.95rem;">Maximillian Colbe</h6>
+                        <p class="text-primary text-uppercase mb-0" style="font-size: 0.65rem; fw-600; letter-spacing: 0.5px;">Director</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="leader-card-clean text-center">
+                    <div class="leader-img-container mb-3">
+                        <img class="img-fluid" src="img/huja.jpeg" alt="Dr. Peter O. Omondi">
+                        <div class="social-overlay">
+                            <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn-social"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="leader-details">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 0.95rem;">Dr. Mandago Huja</h6>
+                        <p class="text-primary text-uppercase mb-0" style="font-size: 0.65rem; fw-600; letter-spacing: 0.5px;">HOD - Clinical Medicine Department</p>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Kadi ya kiongozi */
+    .leader-card-clean {
+        background: #ffffff;
+        padding: 15px;
+        border-radius: 12px;
+        transition: all 0.3s ease;
+    }
+
+    /* Container ya Picha */
+    .leader-img-container {
+        position: relative;
+        width: 150px;
+        height: 150px;
+        margin: 0 auto;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 3px solid #f8f9fa;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .leader-img-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    /* Social Icons Overlay */
+    .social-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 53, 102, 0.7); /* Rangi ya Chuo yenye transparency */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .leader-card-clean:hover .social-overlay {
+        opacity: 1;
+    }
+
+    .leader-card-clean:hover img {
+        transform: scale(1.1);
+    }
+
+    .btn-social {
+        width: 32px;
+        height: 32px;
+        background: #fff;
+        color: #003566;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .btn-social:hover {
+        background: #ffc107;
+        color: #000;
+    }
+
+    /* Maandishi */
+    .fw-600 { font-weight: 600; }
+</style>
+
+
+
+   
+ <div class="container-xxl py-5" style="background-color: #f8f9fa;">
+    <div class="container">
+        <div class="row align-items-end mb-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="col-lg-7">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="bg-primary rounded-pill" style="width: 30px; height: 4px;"></span>
+                    <small class="text-primary fw-bold text-uppercase" style="letter-spacing: 2px; font-size: 0.7rem;">Official Network</small>
+                </div>
+                <h3 class="fw-bold mb-0" style="color: #0d3b66;">Partners & <span class="text-primary">Affiliations</span></h3>
+            </div>
+            <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+                <p class="text-muted small mb-0" style="line-height: 1.6;">STMC collaborates with national regulatory bodies to ensure that all academic programs meet high-quality standards and professional requirements.</p>
+            </div>
+        </div>
+
+        <div class="row g-4 align-items-center justify-content-center text-center">
+            <div class="col-6 col-md-4 col-lg-2 wow fadeIn" data-wow-delay="0.1s">
+                <div class="partner-item">
+                    <div class="partner-logo-wrap">
+                        <img src="img/nacte.png" alt="NACTE" class="partner-img" onerror="this.src='https://placehold.co/100x80/f8f9fa/0d3b66?text=NACTE'">
+                    </div>
+                    <span class="partner-name">NACTE</span>
+                </div>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-2 wow fadeIn" data-wow-delay="0.2s">
+                <div class="partner-item">
+                    <div class="partner-logo-wrap">
+                        <img src="img/necta.png" alt="NECTA" class="partner-img" onerror="this.src='https://placehold.co/100x80/f8f9fa/0d3b66?text=NECTA'">
+                    </div>
+                    <span class="partner-name">NECTA</span>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 wow fadeIn" data-wow-delay="0.3s">
+                <div class="partner-item">
+                    <div class="partner-logo-wrap">
+                        <img src="img/wizara.png" alt="Health" class="partner-img" onerror="this.src='https://placehold.co/100x80/f8f9fa/0d3b66?text=HEALTH'">
+                    </div>
+                    <span class="partner-name">Ministry of Health</span>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 wow fadeIn" data-wow-delay="0.4s">
+                <div class="partner-item">
+                    <div class="partner-logo-wrap">
+                        <img src="img/veta.png" alt="VETA" class="partner-img" onerror="this.src='https://placehold.co/100x80/f8f9fa/0d3b66?text=VETA'">
+                    </div>
+                    <span class="partner-name">VETA</span>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 wow fadeIn" data-wow-delay="0.5s">
+                <div class="partner-item">
+                    <div class="partner-logo-wrap">
+                        <img src="img/helb.jpg" alt="HESLB" class="partner-img" onerror="this.src='https://placehold.co/100x80/f8f9fa/0d3b66?text=HESLB'">
+                    </div>
+                    <span class="partner-name">Loan Board</span>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 wow fadeIn" data-wow-delay="0.6s">
+                <div class="partner-item">
+                    <div class="partner-logo-wrap">
+                        <img src="img/tie.jpg" alt="TIE" class="partner-img" onerror="this.src='https://placehold.co/100x80/f8f9fa/0d3b66?text=TIE'">
+                    </div>
+                    <span class="partner-name">TIE</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 p-3 rounded-4 shadow-sm d-md-flex align-items-center justify-content-between wow fadeInUp" 
+             style="background: #ffffff; border: 1px solid rgba(0,0,0,0.05); border-left: 5px solid #ffc107;" data-wow-delay="0.2s">
+            <div class="d-flex align-items-center">
+                <div class="chat-icon-box me-3">
+                    <i class="fas fa-headset text-primary"></i>
+                </div>
+                <div>
+                    <h6 class="mb-0 fw-bold" style="font-size: 0.85rem; color: #0d3b66;">Have questions about registration?</h6>
+                    <small class="text-muted" style="font-size: 0.75rem;">Our admissions team is online to assist you right now.</small>
+                </div>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm rounded-pill px-4 mt-3 mt-md-0 d-inline-flex align-items-center" style="font-size: 0.75rem; transition: 0.3s;">
+                <i class="fas fa-comment-dots me-2"></i> Start Live Chat
+            </a>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* 1. Mbinu ya kuondoa background nyeupe kwenye JPG logos */
+    .partner-logo-wrap {
+        height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 12px;
+        overflow: hidden;
+    }
+
+    .partner-img {
+        max-height: 55px;
+        max-width: 100%;
+        object-fit: contain;
+        /* Magic Trick: Hii inaondoa background nyeupe ya picha */
+        mix-blend-mode: multiply; 
+        opacity: 0.8;
+        transition: all 0.4s ease;
+    }
+
+    /* 2. Muundo wa kitu kimoja (Item) */
+    .partner-item {
+        padding: 10px;
+        transition: all 0.3s ease;
+        cursor: default;
+    }
+
+    .partner-item:hover .partner-img {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+
+    /* 3. Label ya jina la logo */
+    .partner-name {
+        font-size: 0.62rem;
+        font-weight: 800;
+        color: #adb5bd;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        display: block;
+        transition: 0.3s;
+    }
+
+    .partner-item:hover .partner-name {
+        color: #0d3b66;
+    }
+
+    /* 4. Chat Icon Style */
+    .chat-icon-box {
+        width: 42px;
+        height: 42px;
+        background: #f0f7ff;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+    }
+
+    /* 5. Mobile Adjustments */
+    @media (max-width: 768px) {
+        .partner-img { max-height: 45px; }
+        .partner-name { font-size: 0.55rem; letter-spacing: 1px; }
+    }
+</style>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-3">Quick Links</h4>
+                    <a class="btn btn-link" href="">About SMCC</a>
+                    <a class="btn btn-link" href="">Contact Us</a>
+                    <a class="btn btn-link" href="">Privacy Policy</a>
+                    <a class="btn btn-link" href="">Terms & Conditions</a>
+                    <a class="btn btn-link" href="">FAQs</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-3">Contact Info</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>P.O. Box 905, Tabora, Tanzania</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 755550335</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>stmaximilliancolbe@gmail@gmail.com</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-3">Campus Gallery</h4>
+                    <div class="row g-2 pt-2">
+                        <div class="col-4">
+                            <img class="img-fluid bg-light p-1" src="img/max1.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid bg-light p-1" src="img/max2.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid bg-light p-1" src="img/max3.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid bg-light p-1" src="img/max4.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid bg-light p-1" src="img/max5.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid bg-light p-1" src="img/max6.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-3">Newsletter</h4>
+                    <p>Subscribe to get updates about admissions, events, and news from SMCC.</p>
+                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                        <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email address">
+                        <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">St. Maximilliancolbe College</a>, All Rights Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="#">Home</a>
+                            <a href="#">Privacy</a>
+                            <a href="#">Help</a>
+                            <a href="#">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
